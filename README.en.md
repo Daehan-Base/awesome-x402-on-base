@@ -222,3 +222,5 @@ This repository is licensed under the [MIT License](LICENSE).
 **Maintained with care by Logan (Base Korea Developer Ambassador)**
 
 *Building the future of internet-native payments, one commit at a time.*
+
+- **[OLEG x402 Tools (x402.fored.id)](https://x402.fored.id/)** ([GitHub](https://github.com/foredstudio/oleg-x402-tools)) — Live x402 v2.41 multi-chain Base (`eip155:8453`) & Polygon (`eip155:137`) USDC API & Streamable HTTP MCP gateway (322 paid routes, 639 MCP tools, $0.001–$0.10/call, zero API keys, free `/api/sample/*` previews, `/.well-known/x402` Bazaar discovery).
