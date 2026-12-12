@@ -202,6 +202,9 @@ Contributions are welcome! For detailed guidelines, see [CONTRIBUTING.md](./CONT
 | TypeScript SDK | [→ Local](./external/x402/typescript/) | [→ Origin](https://github.com/coinbase/x402/tree/main/typescript) |
 | Go Implementation | [→ Local](./external/x402/go/) | [→ Origin](https://github.com/coinbase/x402/tree/main/go) |
 
+### Live x402 Services on Base
+### Live x402 Services on Base
+- [DocSmith Paid Document API](https://47.85.56.25.sslip.io) - pay-per-call document processing over x402 v2 on Base mainnet, USDC settling to `0x7D3142475b7f1E59908f44990267bA06aBEB7B8D`. `/v1/text/extract` extracts text from PDF, DOCX, TXT, CSV, TSV, JSON or Markdown at $0.02 per document; `/v1/table/normalize` turns messy CSV/TSV into clean rows with per-column statistics at $0.002 per row ($0.02 minimum per call); `/v1/invoice/parse` returns vendor, amount, date, currency and invoice number with confidence scores at $0.01 per document. Unpaid requests return HTTP 402 with an `accepts[]` payment requirement. No API keys, no signup, no subscription. Free demo route `GET /v1/demo` needs no parameters and returns a built-in sample invoice parse (5 requests per hour per IP); machine-readable price list at `/v1/pricing`. Product documentation: https://oleenwang.github.io/docsmith/ MIT-licensed parsing library: https://github.com/oleenwang/docsmith; x402 conformance suite (public, passing): https://github.com/oleenwang/x402-conformance
 ### Base Chain Resources
 - [Base Official Website](https://base.org)
 - [Base Documentation](https://docs.base.org)
