@@ -202,6 +202,9 @@ Contributions are welcome! For detailed guidelines, see [CONTRIBUTING.md](./CONT
 | TypeScript SDK | [→ Local](./external/x402/typescript/) | [→ Origin](https://github.com/coinbase/x402/tree/main/typescript) |
 | Go Implementation | [→ Local](./external/x402/go/) | [→ Origin](https://github.com/coinbase/x402/tree/main/go) |
 
+### Live x402 Services on Base
+- [DocSmith x402 Document API](https://47.85.56.25.sslip.io) - Pay-per-call document processing over x402 v2 on Base mainnet (USDC, `eip155:8453`): text extraction from PDF, DOCX, TXT, CSV, TSV, JSON or Markdown at $0.02 per document; CSV/TSV normalization at $0.02 per table (up to 1,000 rows) or $0.05 (up to 5,000 rows); invoice parsing at $0.01 per invoice. No account or API key; free demo at `/v1/demo`. ([Pricing](https://47.85.56.25.sslip.io/v1/pricing) | [x402 discovery](https://47.85.56.25.sslip.io/.well-known/x402) | [OpenAPI](https://47.85.56.25.sslip.io/openapi.json))
+
 ### Base Chain Resources
 - [Base Official Website](https://base.org)
 - [Base Documentation](https://docs.base.org)
