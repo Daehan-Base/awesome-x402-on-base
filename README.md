@@ -70,6 +70,7 @@ x402 생태계는 주요 기술 기업들의 지원으로 빠르게 성장하고
 - **AWS** - 클라우드 인프라 지원
 - **Circle** - USDC 스테이블코인 제공자
 - **Anthropic** - AI 통합
+- **[MCPMails](https://mcpmails.com/physical)** ([GitHub](https://github.com/FlicLabs/mcpmails-mcp)) — Live HTTP x402 Base Mainnet USDC physical USPS mail router (`https://mcpmails.com/api/physical/x402/pay`) & Streamable HTTP MCP (`https://mcpmails.com/mcp`) for shipping real postcards ($1.49+), First-Class letters ($1.87+), Certified Mail ($12.99), and EDDM drops.
 
 
 ## 📁 레포지토리 구조
