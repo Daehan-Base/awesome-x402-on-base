@@ -70,6 +70,7 @@ The x402 ecosystem is rapidly growing with support from major tech companies:
 - **AWS** - Cloud infrastructure support
 - **Circle** - USDC stablecoin provider
 - **Anthropic** - AI integration
+- **[MCPMails](https://mcpmails.com/physical)** ([GitHub](https://github.com/FlicLabs/mcpmails-mcp)) — Live HTTP x402 Base Mainnet USDC physical USPS mail router (`https://mcpmails.com/api/physical/x402/pay`) & Streamable HTTP MCP (`https://mcpmails.com/mcp`) for shipping real postcards ($1.49+), First-Class letters ($1.87+), Certified Mail ($12.99), and EDDM drops.
 
 
 ## 📁 Repository Structure
