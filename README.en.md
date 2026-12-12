@@ -203,7 +203,8 @@ Contributions are welcome! For detailed guidelines, see [CONTRIBUTING.md](./CONT
 | Go Implementation | [→ Local](./external/x402/go/) | [→ Origin](https://github.com/coinbase/x402/tree/main/go) |
 
 ### Live x402 Services on Base
-- [Docsmith Paid Document API](http://47.85.56.25:8649) - Pay-per-call document processing over HTTP 402 with USDC on Base. Text extraction from PDF/TXT/CSV/DOCX at $0.02 per document, messy CSV/TSV normalization with column statistics at $0.002 per row, and invoice parsing into vendor/amount/date/currency at $0.01 per document. Unpaid requests return a 402 with an `accepts[]` payment requirement. No API keys, no signup. Free demo route `GET /v1/demo?text=` (5 requests per hour per IP). Machine-readable price list at `/v1/pricing`. MIT-licensed parsing library: [oleenwang/docsmith](https://github.com/oleenwang/docsmith).
+### Live x402 Services on Base
+- [Docsmith Paid Document API](https://47.85.56.25.sslip.io) - Pay-per-call document processing over HTTP 402 with USDC on Base. Text extraction from PDF/TXT/CSV/DOCX at $0.02 per document, messy CSV/TSV normalization with column statistics at $0.002 per row, and invoice parsing into vendor/amount/date/currency at $0.01 per document. Unpaid requests return a 402 with an `accepts[]` payment requirement. No API keys, no signup. Free demo route `GET /v1/demo?text=` (5 requests per hour per IP). Machine-readable price list at `/v1/pricing`. MIT-licensed parsing library: [oleenwang/docsmith](https://github.com/oleenwang/docsmith).
 ### Base Chain Resources
 - [Base Official Website](https://base.org)
 - [Base Documentation](https://docs.base.org)
