@@ -17,6 +17,9 @@
 
 **Quick Start**: [Official Documentation](https://docs.cdp.coinbase.com/x402/welcome) | [Korean Guide](./docs/getting_started.md)
 
+- [money-agent-guard-api](https://money-agent-guard-api.cf-fc2.workers.dev) ([GitHub](https://github.com/mheci/money-agent-guard-mcp)) — Edge AI agent prompt firewall, SSRF validator & secret redactor ($0.005 USDC on Base via x402).
+- [money-doc-ops-api](https://money-doc-ops-api.cf-fc2.workers.dev) ([GitHub](https://github.com/mheci/money-doc-ops-mcp)) — Deterministic PII/secret redactor & document diff API ($0.005 USDC on Base via x402).
+
 ---
 
 ## 📖 이 레포지토리에 대하여
