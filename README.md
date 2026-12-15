@@ -222,3 +222,5 @@ cd external/x402/examples/python
 **Logan (Base Korea Developer Ambassador)가 정성을 담아 관리합니다**
 
 *인터넷 네이티브 결제의 미래를 만들어갑니다, 한 커밋씩.*
+
+- [RadarBG Data APIs](https://radarbg.com/micropay) — 1,100+ deterministic x402 v2 & MPP pay-per-call APIs across 14 niches (OFAC/EU sanctions, GLEIF LEI, 45-country landed cost, openFDA recalls, Polymarket/perps alpha, Solana RugCheck, Shodan/SSL/email security; $0.0015–$0.095 USDC on Base/Arbitrum/Polygon/Avalanche/Solana; [OpenAPI](https://radarbg.com/x402/openapi.json) | [MCP](https://github.com/Radarbg/radar-mcp-server)).
