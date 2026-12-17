@@ -202,6 +202,9 @@ cd external/x402/examples/python
 | TypeScript SDK | [→ 로컬](./external/x402/typescript/) | [→ 원본](https://github.com/coinbase/x402/tree/main/typescript) |
 | Go 구현 | [→ 로컬](./external/x402/go/) | [→ 원본](https://github.com/coinbase/x402/tree/main/go) |
 
+### 라이브 x402 서비스 (Base Mainnet)
+- [GiftAnalyzer (Santa as a Service)](https://giftanalyzer.com/mcp-server) - 공개 소셜 프로필(Instagram, Pinterest, LinkedIn, X, TikTok)을 분석해 예산과 배송 마감일 내에서 eBay, Etsy, Amazon, Open Library의 실제 구매 가능한 선물을 큐레이션하는 원격 Streamable HTTP MCP(`https://giftanalyzer.com/mcp`) 및 Base Mainnet USDC(`eip155:8453`) HTTP x402 서비스. 무료 도구 5종 + 유료 x402 엔드포인트 3종(`/api/x402/curate` $0.50, `/api/x402/analyze` $0.25, `/api/x402/notes` $0.15) 및 Stripe 패스($9+) 지원. ([x402 Discovery](https://giftanalyzer.com/.well-known/x402.json) | [OpenAPI](https://giftanalyzer.com/openapi.json) | [GitHub](https://github.com/theguysaccount/giftanalyzer-mcp))
+
 ### Base 체인 리소스
 - [Base 공식 웹사이트](https://base.org)
 - [Base 문서](https://docs.base.org)

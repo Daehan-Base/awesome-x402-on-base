@@ -202,6 +202,9 @@ Contributions are welcome! For detailed guidelines, see [CONTRIBUTING.md](./CONT
 | TypeScript SDK | [→ Local](./external/x402/typescript/) | [→ Origin](https://github.com/coinbase/x402/tree/main/typescript) |
 | Go Implementation | [→ Local](./external/x402/go/) | [→ Origin](https://github.com/coinbase/x402/tree/main/go) |
 
+### Live x402 Services on Base
+- [GiftAnalyzer (Santa as a Service)](https://giftanalyzer.com/mcp-server) - Remote Streamable HTTP MCP (`https://giftanalyzer.com/mcp`, registry `com.giftanalyzer/giftanalyzer`) and Base Mainnet USDC (`eip155:8453`) HTTP x402 service that analyzes public social profiles (Instagram, Pinterest, LinkedIn, X, TikTok) and curates real shoppable gifts across eBay, Etsy, Amazon, and Open Library within budget and 2026 shipping deadlines. Includes 5 free discovery/browse tools plus 3 pay-per-call x402 endpoints (`/api/x402/curate` $0.50, `/api/x402/analyze` $0.25, `/api/x402/notes` $0.15) and Stripe passes ($9+). ([x402 Discovery](https://giftanalyzer.com/.well-known/x402.json) | [OpenAPI](https://giftanalyzer.com/openapi.json) | [GitHub](https://github.com/theguysaccount/giftanalyzer-mcp))
+
 ### Base Chain Resources
 - [Base Official Website](https://base.org)
 - [Base Documentation](https://docs.base.org)
