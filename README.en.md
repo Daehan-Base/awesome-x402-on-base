@@ -213,6 +213,9 @@ Contributions are welcome! For detailed guidelines, see [CONTRIBUTING.md](./CONT
 - **Issues & Questions** - Open an issue in this repository
 - **Discussions** - Share opinions in GitHub Discussions
 
+### Live x402 Services on Base
+- [Astraya Oracle](https://astrayaoracle.com/developers) - Astrology, tarot, numerology, I Ching, Human Design bodygraph and cosmic intelligence APIs plus a remote MCP server (`https://astrayaoracle.com/mcp`) for AI agents. No signup or API key; pay per successful call in USDC over x402 on Base Mainnet, failed calls are never charged, and every paid response carries an Ed25519 signed receipt. ([x402 Discovery](https://astrayaoracle.com/.well-known/x402) | [OpenAPI](https://astrayaoracle.com/openapi.json) | [llms.txt](https://astrayaoracle.com/llms.txt))
+
 ## 📄 License
 
 This repository is licensed under the [MIT License](LICENSE).

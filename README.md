@@ -213,6 +213,9 @@ cd external/x402/examples/python
 - **이슈 & 질문** - 이 레포지토리에 이슈 열기
 - **토론** - GitHub Discussions에서 의견 공유
 
+### 라이브 x402 서비스 (Base)
+- [Astraya Oracle](https://astrayaoracle.com/developers) - AI 에이전트를 위한 점성술·타로·수비학·주역(I Ching)·휴먼 디자인 바디그래프 등 우주 인텔리전스 API와 원격 MCP 서버(`https://astrayaoracle.com/mcp`). 가입이나 API 키 없이 Base 메인넷 USDC로 x402 결제, 실패한 호출은 무과금, 모든 유료 응답에 Ed25519 서명 영수증 제공. ([x402 Discovery](https://astrayaoracle.com/.well-known/x402) | [OpenAPI](https://astrayaoracle.com/openapi.json) | [llms.txt](https://astrayaoracle.com/llms.txt))
+
 ## 📄 라이선스
 
 이 레포지토리는 [MIT License](LICENSE)에 따라 라이선스가 부여됩니다.
