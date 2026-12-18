@@ -186,6 +186,9 @@ cd external/x402/examples/python
 
 ## 📚 리소스
 
+### 라이브 x402 서비스 (Base)
+- [Van Born Labs](https://vanbornlabs.com/ko/developers/) - AI 에이전트를 위한 호출당 과금 데이터 API와 원격 MCP 서버(`https://vanbornlabs.com/mcp`). 가입이나 API 키 없이 x402로 USDC 결제, 오류 시 무과금, Ed25519 서명 영수증 제공. 원화 환율·대한민국 공휴일·영업일 계산·다음 영업일·양력/음력 변환·시간별 날씨 등 한국어 데이터 API 6종 포함. ([x402 Discovery](https://vanbornlabs.com/.well-known/x402) | [OpenAPI](https://vanbornlabs.com/openapi.json) | [GitHub](https://github.com/arkaduush-code/vanborn-labs-mcp))
+
 ### 공식 x402 리소스
 - 📖 [공식 문서](https://docs.cdp.coinbase.com/x402/welcome)
 - 💻 x402 GitHub: [📂 로컬](./external/x402/) | [🔗 원본](https://github.com/coinbase/x402)
