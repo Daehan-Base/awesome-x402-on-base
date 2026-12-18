@@ -186,6 +186,9 @@ Contributions are welcome! For detailed guidelines, see [CONTRIBUTING.md](./CONT
 
 ## 📚 Resources
 
+### Live x402 Services on Base
+- [Van Born Labs](https://vanbornlabs.com/developers/) - Pay-per-call data APIs and a remote MCP server (`https://vanbornlabs.com/mcp`) for AI agents. No signup or API key; pay per successful call in USDC over x402, no charge on errors, Ed25519 signed receipts. Includes 6 Korea-specific data endpoints (KRW exchange rates, South Korean public holidays, business-day math, next open day, solar/lunar conversion, hourly weather) and a Korean developer page at https://vanbornlabs.com/ko/developers/. ([x402 Discovery](https://vanbornlabs.com/.well-known/x402) | [OpenAPI](https://vanbornlabs.com/openapi.json) | [GitHub](https://github.com/arkaduush-code/vanborn-labs-mcp))
+
 ### Official x402 Resources
 - 📖 [Official Documentation](https://docs.cdp.coinbase.com/x402/welcome)
 - 💻 x402 GitHub: [📂 Local](./external/x402/) | [🔗 Origin](https://github.com/coinbase/x402)
