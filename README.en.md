@@ -207,6 +207,7 @@ Contributions are welcome! For detailed guidelines, see [CONTRIBUTING.md](./CONT
 - [Base Documentation](https://docs.base.org)
 - [Base Sepolia Faucet](https://faucet.quicknode.com/base/sepolia)
 - [Circle USDC Faucet](https://faucet.circle.com/)
+- [402board](https://402board.com) — public measurements of x402 sellers on Base, ranked by attributed USDC settlements, with a free directory JSON
 
 ## 📬 Contact
 

@@ -207,6 +207,7 @@ cd external/x402/examples/python
 - [Base 문서](https://docs.base.org)
 - [Base Sepolia Faucet](https://faucet.quicknode.com/base/sepolia)
 - [Circle USDC Faucet](https://faucet.circle.com/)
+- [402board](https://402board.com) — Base 체인 x402 판매자를 귀속 USDC 정산 기준으로 보여주는 공개 대시보드 (무료 directory JSON 포함)
 
 ## 📬 연락하기
 
